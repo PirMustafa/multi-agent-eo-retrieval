@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">🌍 Multi-Agent Earth Observation Retrieval</h1>
+  <h1 align="center" Multi-Agent Earth Observation Retrieval</h1>
   <p align="center">
     <strong>Agentic Query Decomposition for Spatio-Temporal Information Retrieval</strong>
   </p>
@@ -28,12 +28,12 @@ The system is designed for spatio-temporal information retrieval over satellite 
 
 ## Key Features
 
-- 🧠 **LLM-Powered Task Decomposition** — Automatically breaks complex queries into dependency-ordered sub-tasks with spatial and temporal constraints
-- 🗺️ **Automatic Geocoding** — Resolves place names (e.g. "Po Valley") to bounding boxes via Nominatim/OpenStreetMap
-- ⚡ **Parallel Execution** — Topological sorting groups independent tasks into waves that run concurrently via `asyncio`
-- 🔌 **Pluggable Handlers** — A registry-based design lets you swap stub handlers for real EO connectors without changing the core pipeline
-- 🏠 **Local-First LLM** — Defaults to [Ollama](https://ollama.com/) for fully local inference; also supports OpenAI API
-- ✅ **Fully Tested** — 20 unit tests covering models, planning agent (mocked LLM), registry, and orchestrator
+-  **LLM-Powered Task Decomposition** — Automatically breaks complex queries into dependency-ordered sub-tasks with spatial and temporal constraints
+-  **Automatic Geocoding** — Resolves place names (e.g. "Po Valley") to bounding boxes via Nominatim/OpenStreetMap
+-  **Parallel Execution** — Topological sorting groups independent tasks into waves that run concurrently via `asyncio`
+-  **Pluggable Handlers** — A registry-based design lets you swap stub handlers for real EO connectors without changing the core pipeline
+-  **Local-First LLM** — Defaults to [Ollama](https://ollama.com/) for fully local inference; also supports OpenAI API
+-  **Fully Tested** — 20 unit tests covering models, planning agent (mocked LLM), registry, and orchestrator
 
 ---
 
@@ -243,13 +243,13 @@ All configuration is via environment variables (`.env` file):
 
 | Type | Description | Status |
 |------|-------------|--------|
-| `temporal_retrieval` | Fetch satellite imagery for a region + time window | 🔶 Stub |
-| `urban_growth` | Compute NDBI / classify urban expansion | 🔶 Stub |
-| `vegetation_analysis` | Compute NDVI across time slices | 🔶 Stub |
-| `change_detection` | Image differencing / land-use change | 🔶 Stub |
-| `content_based_image_retrieval` | Find visually similar patches | 📋 Planned |
-| `multi_modal_retrieval` | Text-to-image EO retrieval (CLIP) | 📋 Planned |
-| `synthesis` | Aggregate results into summary report | 🔶 Stub |
+| `temporal_retrieval` | Fetch satellite imagery for a region + time window |  Stub |
+| `urban_growth` | Compute NDBI / classify urban expansion |  Stub |
+| `vegetation_analysis` | Compute NDVI across time slices |  Stub |
+| `change_detection` | Image differencing / land-use change |  Stub |
+| `content_based_image_retrieval` | Find visually similar patches |  Planned |
+| `multi_modal_retrieval` | Text-to-image EO retrieval (CLIP) |  Planned |
+| `synthesis` | Aggregate results into summary report |  Stub |
 
 ---
 
@@ -271,5 +271,5 @@ This project is part of academic research. See [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  Built with 🐍 Python · 🦙 Ollama · 🌍 OpenStreetMap
+  Built with  Python ·  Ollama ·  OpenStreetMap
 </p>
